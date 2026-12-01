@@ -1,0 +1,2291 @@
+{
+  "meta": {
+    "demo": true,
+    "label": "DEMO DATA — Chennai Flood Scenario",
+    "scenario": "North-East Monsoon flash flood, Adyar–Velachery–Pallikaranai corridor",
+    "region": "Chennai, Tamil Nadu, India",
+    "center": [
+      13.0025,
+      80.2305
+    ],
+    "zoom": 14,
+    "capturedAt": "2026-11-29T07:42:18+05:30",
+    "satellitePass": "RISAT-2B SAR — 2026-11-29 06:18 IST",
+    "uavFlight": "UAV-07 / Velachery transect / 118 m AGL",
+    "weather": "Overcast, 24°C, rainfall 82 mm / 24 h",
+    "dataPackage": "RESQ-CHN-2026-1129-07"
+  },
+  "summary": {
+    "peopleDetected": 18,
+    "vehiclesDetected": 13,
+    "buildingsDamaged": 17,
+    "buildingsAssessed": 24,
+    "floodedAreaKm2": 18.4,
+    "priorityZones": 5,
+    "meanGeorefErrorM": 6.6,
+    "roadsBlocked": 3,
+    "roadsAssessed": 6,
+    "confidence": 0.91,
+    "hospitalsOperational": 3,
+    "shelterCapacity": 1630,
+    "shelterOccupancy": 1020
+  },
+  "detections": [
+    {
+      "id": "D-001",
+      "class": "person",
+      "confidence": 0.96,
+      "trackId": "TRK-P-014",
+      "lat": 13.0081,
+      "lng": 80.2168,
+      "bbox": [
+        1020,
+        390,
+        34,
+        92
+      ],
+      "timestamp": "00:00:02.4",
+      "seconds": 2.4,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-002",
+      "class": "person",
+      "confidence": 0.94,
+      "trackId": "TRK-P-015",
+      "lat": 13.0078,
+      "lng": 80.2162,
+      "bbox": [
+        900,
+        340,
+        30,
+        84
+      ],
+      "timestamp": "00:00:02.8",
+      "seconds": 2.8,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-003",
+      "class": "person",
+      "confidence": 0.91,
+      "trackId": "TRK-P-016",
+      "lat": 13.0073,
+      "lng": 80.2171,
+      "bbox": [
+        1120,
+        410,
+        32,
+        88
+      ],
+      "timestamp": "00:00:03.3",
+      "seconds": 3.3,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-004",
+      "class": "person",
+      "confidence": 0.88,
+      "trackId": "TRK-P-017",
+      "lat": 13.0068,
+      "lng": 80.2164,
+      "bbox": [
+        640,
+        300,
+        28,
+        78
+      ],
+      "timestamp": "00:00:04.1",
+      "seconds": 4.1,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-005",
+      "class": "person",
+      "confidence": 0.97,
+      "trackId": "TRK-P-018",
+      "lat": 13.0076,
+      "lng": 80.2176,
+      "bbox": [
+        1180,
+        440,
+        36,
+        96
+      ],
+      "timestamp": "00:00:04.9",
+      "seconds": 4.9,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-006",
+      "class": "person",
+      "confidence": 0.93,
+      "trackId": "TRK-P-019",
+      "lat": 13.0062,
+      "lng": 80.2169,
+      "bbox": [
+        410,
+        360,
+        30,
+        82
+      ],
+      "timestamp": "00:00:05.6",
+      "seconds": 5.6,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-007",
+      "class": "person",
+      "confidence": 0.9,
+      "trackId": "TRK-P-020",
+      "lat": 13.0084,
+      "lng": 80.2159,
+      "bbox": [
+        770,
+        250,
+        27,
+        76
+      ],
+      "timestamp": "00:00:06.3",
+      "seconds": 6.3,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-008",
+      "class": "person",
+      "confidence": 0.86,
+      "trackId": "TRK-P-021",
+      "lat": 13.0065,
+      "lng": 80.2178,
+      "bbox": [
+        980,
+        455,
+        31,
+        86
+      ],
+      "timestamp": "00:00:07.1",
+      "seconds": 7.1,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-009",
+      "class": "person",
+      "confidence": 0.95,
+      "trackId": "TRK-P-022",
+      "lat": 13.007,
+      "lng": 80.2156,
+      "bbox": [
+        280,
+        315,
+        29,
+        80
+      ],
+      "timestamp": "00:00:07.9",
+      "seconds": 7.9,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-010",
+      "class": "person",
+      "confidence": 0.92,
+      "trackId": "TRK-P-023",
+      "lat": 13.008,
+      "lng": 80.2181,
+      "bbox": [
+        1210,
+        360,
+        33,
+        90
+      ],
+      "timestamp": "00:00:08.6",
+      "seconds": 8.6,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-011",
+      "class": "person",
+      "confidence": 0.84,
+      "trackId": "TRK-P-024",
+      "lat": 13.0061,
+      "lng": 80.2162,
+      "bbox": [
+        190,
+        420,
+        28,
+        74
+      ],
+      "timestamp": "00:00:09.4",
+      "seconds": 9.4,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-012",
+      "class": "person",
+      "confidence": 0.89,
+      "trackId": "TRK-P-025",
+      "lat": 13.0074,
+      "lng": 80.217,
+      "bbox": [
+        530,
+        385,
+        30,
+        84
+      ],
+      "timestamp": "00:00:10.2",
+      "seconds": 10.2,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-013",
+      "class": "person",
+      "confidence": 0.87,
+      "trackId": "TRK-P-026",
+      "lat": 13.0069,
+      "lng": 80.2174,
+      "bbox": [
+        860,
+        430,
+        31,
+        82
+      ],
+      "timestamp": "00:00:11.0",
+      "seconds": 11,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-014",
+      "class": "person",
+      "confidence": 0.93,
+      "trackId": "TRK-P-027",
+      "lat": 13.0083,
+      "lng": 80.2166,
+      "bbox": [
+        1090,
+        300,
+        32,
+        88
+      ],
+      "timestamp": "00:00:11.8",
+      "seconds": 11.8,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-015",
+      "class": "person",
+      "confidence": 0.95,
+      "trackId": "TRK-P-031",
+      "lat": 12.9994,
+      "lng": 80.2412,
+      "bbox": [
+        310,
+        500,
+        30,
+        78
+      ],
+      "timestamp": "00:00:13.1",
+      "seconds": 13.1,
+      "zone": "Z-01"
+    },
+    {
+      "id": "D-016",
+      "class": "person",
+      "confidence": 0.89,
+      "trackId": "TRK-P-032",
+      "lat": 12.9824,
+      "lng": 80.2202,
+      "bbox": [
+        1080,
+        490,
+        29,
+        80
+      ],
+      "timestamp": "00:00:14.7",
+      "seconds": 14.7,
+      "zone": "Z-02"
+    },
+    {
+      "id": "D-017",
+      "class": "person",
+      "confidence": 0.91,
+      "trackId": "TRK-P-033",
+      "lat": 12.992,
+      "lng": 80.2397,
+      "bbox": [
+        760,
+        470,
+        28,
+        76
+      ],
+      "timestamp": "00:00:16.2",
+      "seconds": 16.2,
+      "zone": "Z-04"
+    },
+    {
+      "id": "D-018",
+      "class": "person",
+      "confidence": 0.86,
+      "trackId": "TRK-P-034",
+      "lat": 13.0171,
+      "lng": 80.2478,
+      "bbox": [
+        470,
+        520,
+        30,
+        82
+      ],
+      "timestamp": "00:00:17.8",
+      "seconds": 17.8,
+      "zone": "Z-05"
+    },
+    {
+      "id": "D-019",
+      "class": "vehicle",
+      "confidence": 0.93,
+      "trackId": "TRK-V-041",
+      "lat": 13.0088,
+      "lng": 80.2188,
+      "bbox": [
+        220,
+        560,
+        122,
+        70
+      ],
+      "timestamp": "00:00:03.7",
+      "seconds": 3.7,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-020",
+      "class": "vehicle",
+      "confidence": 0.88,
+      "trackId": "TRK-V-042",
+      "lat": 13.0079,
+      "lng": 80.2193,
+      "bbox": [
+        700,
+        585,
+        132,
+        74
+      ],
+      "timestamp": "00:00:04.5",
+      "seconds": 4.5,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-021",
+      "class": "vehicle",
+      "confidence": 0.91,
+      "trackId": "TRK-V-043",
+      "lat": 13.0067,
+      "lng": 80.2152,
+      "bbox": [
+        1130,
+        545,
+        118,
+        68
+      ],
+      "timestamp": "00:00:05.1",
+      "seconds": 5.1,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-022",
+      "class": "vehicle",
+      "confidence": 0.84,
+      "trackId": "TRK-V-044",
+      "lat": 13.0059,
+      "lng": 80.2168,
+      "bbox": [
+        420,
+        610,
+        126,
+        72
+      ],
+      "timestamp": "00:00:06.7",
+      "seconds": 6.7,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-023",
+      "class": "vehicle",
+      "confidence": 0.9,
+      "trackId": "TRK-V-045",
+      "lat": 13.0071,
+      "lng": 80.2184,
+      "bbox": [
+        920,
+        575,
+        120,
+        66
+      ],
+      "timestamp": "00:00:08.0",
+      "seconds": 8,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-024",
+      "class": "vehicle",
+      "confidence": 0.79,
+      "trackId": "TRK-V-046",
+      "lat": 12.9998,
+      "lng": 80.2421,
+      "bbox": [
+        270,
+        515,
+        110,
+        62
+      ],
+      "timestamp": "00:00:12.5",
+      "seconds": 12.5,
+      "zone": "Z-01"
+    },
+    {
+      "id": "D-025",
+      "class": "vehicle",
+      "confidence": 0.87,
+      "trackId": "TRK-V-047",
+      "lat": 12.9989,
+      "lng": 80.2408,
+      "bbox": [
+        680,
+        530,
+        116,
+        64
+      ],
+      "timestamp": "00:00:13.9",
+      "seconds": 13.9,
+      "zone": "Z-01"
+    },
+    {
+      "id": "D-026",
+      "class": "vehicle",
+      "confidence": 0.82,
+      "trackId": "TRK-V-048",
+      "lat": 12.9818,
+      "lng": 80.2196,
+      "bbox": [
+        1050,
+        500,
+        112,
+        60
+      ],
+      "timestamp": "00:00:15.0",
+      "seconds": 15,
+      "zone": "Z-02"
+    },
+    {
+      "id": "D-027",
+      "class": "vehicle",
+      "confidence": 0.86,
+      "trackId": "TRK-V-049",
+      "lat": 12.9827,
+      "lng": 80.2209,
+      "bbox": [
+        1160,
+        540,
+        124,
+        70
+      ],
+      "timestamp": "00:00:16.0",
+      "seconds": 16,
+      "zone": "Z-02"
+    },
+    {
+      "id": "D-028",
+      "class": "vehicle",
+      "confidence": 0.89,
+      "trackId": "TRK-V-050",
+      "lat": 12.9916,
+      "lng": 80.2389,
+      "bbox": [
+        710,
+        480,
+        118,
+        66
+      ],
+      "timestamp": "00:00:16.8",
+      "seconds": 16.8,
+      "zone": "Z-04"
+    },
+    {
+      "id": "D-029",
+      "class": "vehicle",
+      "confidence": 0.77,
+      "trackId": "TRK-V-051",
+      "lat": 12.9924,
+      "lng": 80.2402,
+      "bbox": [
+        810,
+        520,
+        110,
+        64
+      ],
+      "timestamp": "00:00:17.2",
+      "seconds": 17.2,
+      "zone": "Z-04"
+    },
+    {
+      "id": "D-030",
+      "class": "vehicle",
+      "confidence": 0.85,
+      "trackId": "TRK-V-052",
+      "lat": 13.0167,
+      "lng": 80.2484,
+      "bbox": [
+        430,
+        540,
+        120,
+        68
+      ],
+      "timestamp": "00:00:18.3",
+      "seconds": 18.3,
+      "zone": "Z-05"
+    },
+    {
+      "id": "D-031",
+      "class": "vehicle",
+      "confidence": 0.8,
+      "trackId": "TRK-V-053",
+      "lat": 13.0175,
+      "lng": 80.2472,
+      "bbox": [
+        520,
+        505,
+        112,
+        64
+      ],
+      "timestamp": "00:00:19.0",
+      "seconds": 19,
+      "zone": "Z-05"
+    },
+    {
+      "id": "D-032",
+      "class": "building",
+      "confidence": 0.92,
+      "trackId": "TRK-B-101",
+      "lat": 13.0082,
+      "lng": 80.216,
+      "bbox": [
+        240,
+        170,
+        190,
+        145
+      ],
+      "timestamp": "00:00:02.9",
+      "seconds": 2.9,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-033",
+      "class": "building",
+      "confidence": 0.89,
+      "trackId": "TRK-B-102",
+      "lat": 13.0074,
+      "lng": 80.2166,
+      "bbox": [
+        510,
+        195,
+        176,
+        138
+      ],
+      "timestamp": "00:00:03.5",
+      "seconds": 3.5,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-034",
+      "class": "building",
+      "confidence": 0.94,
+      "trackId": "TRK-B-103",
+      "lat": 13.0068,
+      "lng": 80.2158,
+      "bbox": [
+        760,
+        160,
+        205,
+        150
+      ],
+      "timestamp": "00:00:04.3",
+      "seconds": 4.3,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-035",
+      "class": "building",
+      "confidence": 0.87,
+      "trackId": "TRK-B-104",
+      "lat": 13.0063,
+      "lng": 80.2174,
+      "bbox": [
+        1000,
+        205,
+        186,
+        142
+      ],
+      "timestamp": "00:00:05.0",
+      "seconds": 5,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-036",
+      "class": "building",
+      "confidence": 0.91,
+      "trackId": "TRK-B-105",
+      "lat": 13.008,
+      "lng": 80.2178,
+      "bbox": [
+        1180,
+        155,
+        178,
+        136
+      ],
+      "timestamp": "00:00:05.8",
+      "seconds": 5.8,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-037",
+      "class": "building",
+      "confidence": 0.83,
+      "trackId": "TRK-B-106",
+      "lat": 13.007,
+      "lng": 80.2184,
+      "bbox": [
+        160,
+        245,
+        170,
+        128
+      ],
+      "timestamp": "00:00:06.5",
+      "seconds": 6.5,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-038",
+      "class": "building",
+      "confidence": 0.9,
+      "trackId": "TRK-B-107",
+      "lat": 13.0062,
+      "lng": 80.2152,
+      "bbox": [
+        865,
+        220,
+        196,
+        146
+      ],
+      "timestamp": "00:00:07.4",
+      "seconds": 7.4,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-039",
+      "class": "building",
+      "confidence": 0.86,
+      "trackId": "TRK-B-108",
+      "lat": 13.0076,
+      "lng": 80.2152,
+      "bbox": [
+        620,
+        260,
+        166,
+        124
+      ],
+      "timestamp": "00:00:08.2",
+      "seconds": 8.2,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-040",
+      "class": "building",
+      "confidence": 0.88,
+      "trackId": "TRK-B-109",
+      "lat": 13.0086,
+      "lng": 80.2171,
+      "bbox": [
+        1095,
+        255,
+        172,
+        130
+      ],
+      "timestamp": "00:00:09.1",
+      "seconds": 9.1,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-041",
+      "class": "building",
+      "confidence": 0.92,
+      "trackId": "TRK-B-110",
+      "lat": 13.0059,
+      "lng": 80.2161,
+      "bbox": [
+        360,
+        290,
+        180,
+        134
+      ],
+      "timestamp": "00:00:10.0",
+      "seconds": 10,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-042",
+      "class": "building",
+      "confidence": 0.84,
+      "trackId": "TRK-B-111",
+      "lat": 13.0066,
+      "lng": 80.2186,
+      "bbox": [
+        930,
+        285,
+        164,
+        122
+      ],
+      "timestamp": "00:00:10.8",
+      "seconds": 10.8,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-043",
+      "class": "building",
+      "confidence": 0.79,
+      "trackId": "TRK-B-112",
+      "lat": 12.9995,
+      "lng": 80.242,
+      "bbox": [
+        220,
+        330,
+        168,
+        128
+      ],
+      "timestamp": "00:00:13.4",
+      "seconds": 13.4,
+      "zone": "Z-01"
+    },
+    {
+      "id": "D-044",
+      "class": "building",
+      "confidence": 0.81,
+      "trackId": "TRK-B-113",
+      "lat": 12.9825,
+      "lng": 80.2208,
+      "bbox": [
+        1050,
+        345,
+        174,
+        132
+      ],
+      "timestamp": "00:00:15.5",
+      "seconds": 15.5,
+      "zone": "Z-02"
+    },
+    {
+      "id": "D-045",
+      "class": "building",
+      "confidence": 0.88,
+      "trackId": "TRK-B-114",
+      "lat": 12.9918,
+      "lng": 80.2393,
+      "bbox": [
+        680,
+        320,
+        182,
+        136
+      ],
+      "timestamp": "00:00:16.5",
+      "seconds": 16.5,
+      "zone": "Z-04"
+    },
+    {
+      "id": "D-046",
+      "class": "building",
+      "confidence": 0.76,
+      "trackId": "TRK-B-115",
+      "lat": 13.0172,
+      "lng": 80.2482,
+      "bbox": [
+        390,
+        350,
+        160,
+        120
+      ],
+      "timestamp": "00:00:18.0",
+      "seconds": 18,
+      "zone": "Z-05"
+    },
+    {
+      "id": "D-047",
+      "class": "building",
+      "confidence": 0.9,
+      "trackId": "TRK-B-116",
+      "lat": 13.0076,
+      "lng": 80.217,
+      "bbox": [
+        590,
+        365,
+        190,
+        140
+      ],
+      "timestamp": "00:00:19.6",
+      "seconds": 19.6,
+      "zone": "Z-03"
+    },
+    {
+      "id": "D-048",
+      "class": "building",
+      "confidence": 0.85,
+      "trackId": "TRK-B-117",
+      "lat": 13.0064,
+      "lng": 80.2156,
+      "bbox": [
+        830,
+        380,
+        178,
+        132
+      ],
+      "timestamp": "00:00:20.4",
+      "seconds": 20.4,
+      "zone": "Z-03"
+    }
+  ],
+  "floodExtent": {
+    "name": "Adyar–Velachery flood extent",
+    "coordinates": [
+      [
+        13.0235,
+        80.2045
+      ],
+      [
+        13.0218,
+        80.2288
+      ],
+      [
+        13.0142,
+        80.2472
+      ],
+      [
+        13.0032,
+        80.2548
+      ],
+      [
+        12.9884,
+        80.2506
+      ],
+      [
+        12.9768,
+        80.2322
+      ],
+      [
+        12.9748,
+        80.2116
+      ],
+      [
+        12.9852,
+        80.2022
+      ],
+      [
+        13.0036,
+        80.2014
+      ],
+      [
+        13.0162,
+        80.2038
+      ]
+    ]
+  },
+  "secondaryFloodPatches": [
+    {
+      "name": "Pallikaranai marsh spillover",
+      "coordinates": [
+        [
+          12.9848,
+          80.2124
+        ],
+        [
+          12.9802,
+          80.2262
+        ],
+        [
+          12.9714,
+          80.2248
+        ],
+        [
+          12.9698,
+          80.2101
+        ],
+        [
+          12.9772,
+          80.2058
+        ]
+      ]
+    },
+    {
+      "name": "Adyar riverbank inundation",
+      "coordinates": [
+        [
+          13.0201,
+          80.2408
+        ],
+        [
+          13.0154,
+          80.2516
+        ],
+        [
+          13.0088,
+          80.2501
+        ],
+        [
+          13.0112,
+          80.2382
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "B-01",
+      "name": "Sai Nagar Apartments",
+      "type": "Residential",
+      "zone": "Z-03",
+      "lat": 13.0082,
+      "lng": 80.216,
+      "damage": "major",
+      "floodDepthM": 1.4,
+      "occupancy": 62,
+      "confidence": 0.93
+    },
+    {
+      "id": "B-02",
+      "name": "Velachery Supermarket",
+      "type": "Commercial",
+      "zone": "Z-03",
+      "lat": 13.0074,
+      "lng": 80.2168,
+      "damage": "minor",
+      "floodDepthM": 0.5,
+      "occupancy": 18,
+      "confidence": 0.88
+    },
+    {
+      "id": "B-03",
+      "name": "Lakshmi Vidyalaya School",
+      "type": "Public",
+      "zone": "Z-03",
+      "lat": 13.0067,
+      "lng": 80.2157,
+      "damage": "none",
+      "floodDepthM": 0.1,
+      "occupancy": 0,
+      "confidence": 0.9
+    },
+    {
+      "id": "B-04",
+      "name": "Vijayanagar Market Block",
+      "type": "Commercial",
+      "zone": "Z-03",
+      "lat": 13.0063,
+      "lng": 80.2174,
+      "damage": "major",
+      "floodDepthM": 1.8,
+      "occupancy": 34,
+      "confidence": 0.91
+    },
+    {
+      "id": "B-05",
+      "name": "Adyar Riverside Residency",
+      "type": "Residential",
+      "zone": "Z-03",
+      "lat": 13.0081,
+      "lng": 80.2179,
+      "damage": "destroyed",
+      "floodDepthM": 2.4,
+      "occupancy": 48,
+      "confidence": 0.96
+    },
+    {
+      "id": "B-06",
+      "name": "TVS Employees Quarters",
+      "type": "Residential",
+      "zone": "Z-03",
+      "lat": 13.007,
+      "lng": 80.2184,
+      "damage": "none",
+      "floodDepthM": 0.2,
+      "occupancy": 25,
+      "confidence": 0.84
+    },
+    {
+      "id": "B-07",
+      "name": "Ganesh Nagar Clinic",
+      "type": "Health",
+      "zone": "Z-03",
+      "lat": 13.0062,
+      "lng": 80.2151,
+      "damage": "major",
+      "floodDepthM": 1.2,
+      "occupancy": 12,
+      "confidence": 0.89
+    },
+    {
+      "id": "B-08",
+      "name": "Velachery Bus Depot",
+      "type": "Transport",
+      "zone": "Z-03",
+      "lat": 13.0076,
+      "lng": 80.2153,
+      "damage": "minor",
+      "floodDepthM": 0.6,
+      "occupancy": 40,
+      "confidence": 0.86
+    },
+    {
+      "id": "B-09",
+      "name": "Baby Nagar Block C",
+      "type": "Residential",
+      "zone": "Z-03",
+      "lat": 13.0086,
+      "lng": 80.2172,
+      "damage": "destroyed",
+      "floodDepthM": 2.8,
+      "occupancy": 37,
+      "confidence": 0.94
+    },
+    {
+      "id": "B-10",
+      "name": "Perungudi Industrial Shed 4",
+      "type": "Industrial",
+      "zone": "Z-01",
+      "lat": 12.9996,
+      "lng": 80.2419,
+      "damage": "major",
+      "floodDepthM": 1.6,
+      "occupancy": 22,
+      "confidence": 0.87
+    },
+    {
+      "id": "B-11",
+      "name": "Perungudi Community Centre",
+      "type": "Public",
+      "zone": "Z-01",
+      "lat": 12.9988,
+      "lng": 80.2408,
+      "damage": "none",
+      "floodDepthM": 0.3,
+      "occupancy": 0,
+      "confidence": 0.92
+    },
+    {
+      "id": "B-12",
+      "name": "OMR Service Road Complex",
+      "type": "Commercial",
+      "zone": "Z-01",
+      "lat": 12.9999,
+      "lng": 80.2428,
+      "damage": "destroyed",
+      "floodDepthM": 2.2,
+      "occupancy": 56,
+      "confidence": 0.95
+    },
+    {
+      "id": "B-13",
+      "name": "Perungudi Lakeview Flats",
+      "type": "Residential",
+      "zone": "Z-01",
+      "lat": 12.9983,
+      "lng": 80.2414,
+      "damage": "minor",
+      "floodDepthM": 0.7,
+      "occupancy": 44,
+      "confidence": 0.82
+    },
+    {
+      "id": "B-14",
+      "name": "Pallikaranai Marsh Hut Cluster",
+      "type": "Residential",
+      "zone": "Z-02",
+      "lat": 12.9824,
+      "lng": 80.2204,
+      "damage": "major",
+      "floodDepthM": 1.9,
+      "occupancy": 31,
+      "confidence": 0.85
+    },
+    {
+      "id": "B-15",
+      "name": "Pallikaranai Panchayat Office",
+      "type": "Public",
+      "zone": "Z-02",
+      "lat": 12.9831,
+      "lng": 80.2211,
+      "damage": "none",
+      "floodDepthM": 0.1,
+      "occupancy": 0,
+      "confidence": 0.9
+    },
+    {
+      "id": "B-16",
+      "name": "Marsh Edge Warehousing",
+      "type": "Industrial",
+      "zone": "Z-02",
+      "lat": 12.9817,
+      "lng": 80.2197,
+      "damage": "destroyed",
+      "floodDepthM": 2.5,
+      "occupancy": 16,
+      "confidence": 0.93
+    },
+    {
+      "id": "B-17",
+      "name": "Pallikaranai Primary Health Centre",
+      "type": "Health",
+      "zone": "Z-02",
+      "lat": 12.9828,
+      "lng": 80.2215,
+      "damage": "major",
+      "floodDepthM": 1.1,
+      "occupancy": 9,
+      "confidence": 0.88
+    },
+    {
+      "id": "B-18",
+      "name": "Taramani Link Apartments",
+      "type": "Residential",
+      "zone": "Z-04",
+      "lat": 12.9919,
+      "lng": 80.2394,
+      "damage": "destroyed",
+      "floodDepthM": 2,
+      "occupancy": 51,
+      "confidence": 0.91
+    },
+    {
+      "id": "B-19",
+      "name": "Taramani Research Annex",
+      "type": "Research",
+      "zone": "Z-04",
+      "lat": 12.9926,
+      "lng": 80.2403,
+      "damage": "none",
+      "floodDepthM": 0.2,
+      "occupancy": 5,
+      "confidence": 0.86
+    },
+    {
+      "id": "B-20",
+      "name": "Taramani Transit Housing",
+      "type": "Residential",
+      "zone": "Z-04",
+      "lat": 12.9912,
+      "lng": 80.2386,
+      "damage": "minor",
+      "floodDepthM": 0.5,
+      "occupancy": 28,
+      "confidence": 0.84
+    },
+    {
+      "id": "B-21",
+      "name": "Adyar Riverbank Tenements",
+      "type": "Residential",
+      "zone": "Z-05",
+      "lat": 13.0171,
+      "lng": 80.2479,
+      "damage": "major",
+      "floodDepthM": 1.5,
+      "occupancy": 67,
+      "confidence": 0.9
+    },
+    {
+      "id": "B-22",
+      "name": "Kotturpuram Community Hall",
+      "type": "Public",
+      "zone": "Z-05",
+      "lat": 13.0164,
+      "lng": 80.2486,
+      "damage": "none",
+      "floodDepthM": 0.3,
+      "occupancy": 0,
+      "confidence": 0.87
+    },
+    {
+      "id": "B-23",
+      "name": "Adyar Boat Club Store",
+      "type": "Recreation",
+      "zone": "Z-05",
+      "lat": 13.0177,
+      "lng": 80.2473,
+      "damage": "destroyed",
+      "floodDepthM": 2.3,
+      "occupancy": 4,
+      "confidence": 0.92
+    },
+    {
+      "id": "B-24",
+      "name": "Besant Nagar Utility Block",
+      "type": "Utility",
+      "zone": "Z-05",
+      "lat": 13.0169,
+      "lng": 80.2491,
+      "damage": "none",
+      "floodDepthM": 0.1,
+      "occupancy": 0,
+      "confidence": 0.89
+    }
+  ],
+  "roads": [
+    {
+      "id": "R-01",
+      "name": "Velachery Main Road",
+      "status": "blocked",
+      "depthM": 1.2,
+      "zone": "Z-03",
+      "reason": "Bridge approach submerged; debris across carriageway",
+      "coordinates": [
+        [
+          13.0108,
+          80.2141
+        ],
+        [
+          13.0085,
+          80.2162
+        ],
+        [
+          13.0061,
+          80.218
+        ],
+        [
+          13.0038,
+          80.2195
+        ]
+      ]
+    },
+    {
+      "id": "R-02",
+      "name": "Adyar Bridge / Sardar Patel Road",
+      "status": "blocked",
+      "depthM": 2.1,
+      "zone": "Z-05",
+      "reason": "River at danger mark; bridge closed by civic authority",
+      "coordinates": [
+        [
+          13.0189,
+          80.2452
+        ],
+        [
+          13.0163,
+          80.2496
+        ],
+        [
+          13.0138,
+          80.2528
+        ]
+      ]
+    },
+    {
+      "id": "R-03",
+      "name": "Rajiv Gandhi Salai (OMR)",
+      "status": "passable",
+      "depthM": 0.2,
+      "zone": "Z-01",
+      "reason": "Two lanes passable; heavy congestion",
+      "coordinates": [
+        [
+          12.9918,
+          80.2448
+        ],
+        [
+          12.9982,
+          80.2427
+        ],
+        [
+          13.0051,
+          80.2404
+        ],
+        [
+          13.0117,
+          80.2387
+        ]
+      ]
+    },
+    {
+      "id": "R-04",
+      "name": "Inner Ring Road",
+      "status": "passable",
+      "depthM": 0.4,
+      "zone": "Z-04",
+      "reason": "Partial waterlogging; 4x4 recommended",
+      "coordinates": [
+        [
+          13.0152,
+          80.2312
+        ],
+        [
+          13.0074,
+          80.2288
+        ],
+        [
+          13.0002,
+          80.2281
+        ],
+        [
+          12.9928,
+          80.2298
+        ]
+      ]
+    },
+    {
+      "id": "R-05",
+      "name": "Pallikaranai Marsh Road",
+      "status": "blocked",
+      "depthM": 1.6,
+      "zone": "Z-02",
+      "reason": "Culvert overflow; embankment breached",
+      "coordinates": [
+        [
+          12.9872,
+          80.2148
+        ],
+        [
+          12.9838,
+          80.2192
+        ],
+        [
+          12.9801,
+          80.2241
+        ],
+        [
+          12.9772,
+          80.2279
+        ]
+      ]
+    },
+    {
+      "id": "R-06",
+      "name": "Taramani Link Road",
+      "status": "passable",
+      "depthM": 0.3,
+      "zone": "Z-04",
+      "reason": "Passable for relief vehicles",
+      "coordinates": [
+        [
+          12.9898,
+          80.2362
+        ],
+        [
+          12.9932,
+          80.2384
+        ],
+        [
+          12.9968,
+          80.2407
+        ]
+      ]
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "H-01",
+      "name": "Velachery Government Hospital",
+      "lat": 13.0049,
+      "lng": 80.2204,
+      "beds": 180,
+      "available": 34,
+      "traumaLevel": "Level II",
+      "status": "operational",
+      "zone": "Z-03"
+    },
+    {
+      "id": "H-02",
+      "name": "Dr. Kamakshi Memorial Hospital",
+      "lat": 12.9861,
+      "lng": 80.2077,
+      "beds": 250,
+      "available": 61,
+      "traumaLevel": "Level I",
+      "status": "operational",
+      "zone": "Z-02"
+    },
+    {
+      "id": "H-03",
+      "name": "Adyar Cancer Institute",
+      "lat": 13.0069,
+      "lng": 80.2494,
+      "beds": 420,
+      "available": 88,
+      "traumaLevel": "Level III",
+      "status": "operational",
+      "zone": "Z-05"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "S-01",
+      "name": "Velachery Corporation School",
+      "lat": 13.0031,
+      "lng": 80.2181,
+      "capacity": 420,
+      "occupancy": 310,
+      "status": "open",
+      "zone": "Z-03"
+    },
+    {
+      "id": "S-02",
+      "name": "Perungudi Community Hall",
+      "lat": 12.9969,
+      "lng": 80.2432,
+      "capacity": 260,
+      "occupancy": 190,
+      "status": "near capacity",
+      "zone": "Z-01"
+    },
+    {
+      "id": "S-03",
+      "name": "IIT Madras Indoor Sports Complex",
+      "lat": 12.9916,
+      "lng": 80.2338,
+      "capacity": 600,
+      "occupancy": 280,
+      "status": "open",
+      "zone": "Z-04"
+    },
+    {
+      "id": "S-04",
+      "name": "Adyar Relief Camp",
+      "lat": 13.0103,
+      "lng": 80.2521,
+      "capacity": 350,
+      "occupancy": 240,
+      "status": "open",
+      "zone": "Z-05"
+    }
+  ],
+  "priorityZones": [
+    {
+      "id": "Z-03",
+      "name": "Velachery West",
+      "rank": 1,
+      "riskScore": 94,
+      "center": [
+        13.0074,
+        80.2168
+      ],
+      "radiusM": 720,
+      "people": 14,
+      "vehicles": 5,
+      "buildingsFloodedPct": 80,
+      "floodDepthM": 1.4,
+      "access": "Blocked — Velachery Main Road submerged",
+      "route": "Route B",
+      "recommendation": "Zone 3 is priority 1 because 14 people were detected, 80% of buildings are flooded and Velachery Main Road is submerged. Send 2 boats and 1 medical team via Route B.",
+      "factors": {
+        "life": 45,
+        "damage": 25,
+        "access": 16,
+        "exposure": 8
+      }
+    },
+    {
+      "id": "Z-01",
+      "name": "Perungudi Lowlands",
+      "rank": 2,
+      "riskScore": 86,
+      "center": [
+        12.9991,
+        80.2414
+      ],
+      "radiusM": 560,
+      "people": 1,
+      "vehicles": 2,
+      "buildingsFloodedPct": 74,
+      "floodDepthM": 1.8,
+      "access": "Restricted — OMR passable, service roads submerged",
+      "route": "Route A",
+      "recommendation": "Zone 1 is priority 2 because 74% of buildings are inundated and the industrial belt has no dry access. Deploy 1 boat and 1 ambulance via OMR.",
+      "factors": {
+        "life": 15,
+        "damage": 28,
+        "access": 25,
+        "exposure": 18
+      }
+    },
+    {
+      "id": "Z-02",
+      "name": "Pallikaranai Marsh Edge",
+      "rank": 3,
+      "riskScore": 78,
+      "center": [
+        12.9822,
+        80.2204
+      ],
+      "radiusM": 840,
+      "people": 1,
+      "vehicles": 2,
+      "buildingsFloodedPct": 68,
+      "floodDepthM": 1.7,
+      "access": "Blocked — Marsh Road breached",
+      "route": "Route C",
+      "recommendation": "Zone 2 is priority 3 because the marsh culvert has breached and 68% of structures are flooded. Send 1 boat team and relief kits via Route C.",
+      "factors": {
+        "life": 12,
+        "damage": 26,
+        "access": 24,
+        "exposure": 16
+      }
+    },
+    {
+      "id": "Z-04",
+      "name": "Taramani Link Corridor",
+      "rank": 4,
+      "riskScore": 69,
+      "center": [
+        12.9919,
+        80.2392
+      ],
+      "radiusM": 610,
+      "people": 1,
+      "vehicles": 2,
+      "buildingsFloodedPct": 51,
+      "floodDepthM": 0.9,
+      "access": "Passable — Taramani Link Road open",
+      "route": "Route D",
+      "recommendation": "Zone 4 is priority 4 because 51% of buildings are affected, but Taramani Link Road remains passable. Position a medical team and open shelter beds.",
+      "factors": {
+        "life": 10,
+        "damage": 22,
+        "access": 18,
+        "exposure": 19
+      }
+    },
+    {
+      "id": "Z-05",
+      "name": "Adyar Riverbank",
+      "rank": 5,
+      "riskScore": 58,
+      "center": [
+        13.0171,
+        80.2478
+      ],
+      "radiusM": 650,
+      "people": 1,
+      "vehicles": 2,
+      "buildingsFloodedPct": 44,
+      "floodDepthM": 0.8,
+      "access": "Blocked — Adyar Bridge closed",
+      "route": "Route E",
+      "recommendation": "Zone 5 is priority 5 because riverbank tenements are isolated but evacuation is already underway. Keep 1 ambulance on standby at Adyar Relief Camp.",
+      "factors": {
+        "life": 8,
+        "damage": 18,
+        "access": 20,
+        "exposure": 12
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "Route B",
+      "name": "Adyar Relief Camp → Velachery West",
+      "zone": "Z-03",
+      "etaMin": 18,
+      "distanceKm": 7.4,
+      "status": "recommended",
+      "coordinates": [
+        [
+          13.0103,
+          80.2521
+        ],
+        [
+          13.0071,
+          80.2448
+        ],
+        [
+          13.0032,
+          80.2376
+        ],
+        [
+          13.0002,
+          80.2281
+        ],
+        [
+          12.9991,
+          80.2215
+        ],
+        [
+          13.0028,
+          80.2182
+        ],
+        [
+          13.0074,
+          80.2168
+        ]
+      ]
+    },
+    {
+      "id": "Route A",
+      "name": "OMR Staging → Perungudi Lowlands",
+      "zone": "Z-01",
+      "etaMin": 12,
+      "distanceKm": 4.1,
+      "status": "active",
+      "coordinates": [
+        [
+          12.9918,
+          80.2448
+        ],
+        [
+          12.9954,
+          80.2437
+        ],
+        [
+          12.9991,
+          80.2414
+        ]
+      ]
+    },
+    {
+      "id": "Route C",
+      "name": "Kamakshi Hospital → Pallikaranai Marsh Edge",
+      "zone": "Z-02",
+      "etaMin": 26,
+      "distanceKm": 9.8,
+      "status": "active",
+      "coordinates": [
+        [
+          12.9861,
+          80.2077
+        ],
+        [
+          12.9848,
+          80.2126
+        ],
+        [
+          12.9822,
+          80.2204
+        ]
+      ]
+    },
+    {
+      "id": "Route D",
+      "name": "IIT Madras Shelter → Taramani Link Corridor",
+      "zone": "Z-04",
+      "etaMin": 9,
+      "distanceKm": 2.8,
+      "status": "active",
+      "coordinates": [
+        [
+          12.9916,
+          80.2338
+        ],
+        [
+          12.9919,
+          80.2365
+        ],
+        [
+          12.9919,
+          80.2392
+        ]
+      ]
+    },
+    {
+      "id": "Route E",
+      "name": "Adyar Camp → Adyar Riverbank",
+      "zone": "Z-05",
+      "etaMin": 15,
+      "distanceKm": 3.6,
+      "status": "standby",
+      "coordinates": [
+        [
+          13.0103,
+          80.2521
+        ],
+        [
+          13.0133,
+          80.2492
+        ],
+        [
+          13.0171,
+          80.2478
+        ]
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES-01",
+      "category": "Rescue boats",
+      "total": 12,
+      "available": 7,
+      "deployed": 5,
+      "unit": "units"
+    },
+    {
+      "id": "RES-02",
+      "category": "Medical teams",
+      "total": 8,
+      "available": 4,
+      "deployed": 4,
+      "unit": "teams"
+    },
+    {
+      "id": "RES-03",
+      "category": "Ambulances",
+      "total": 10,
+      "available": 6,
+      "deployed": 4,
+      "unit": "vehicles"
+    },
+    {
+      "id": "RES-04",
+      "category": "NDRF teams",
+      "total": 3,
+      "available": 2,
+      "deployed": 1,
+      "unit": "teams"
+    },
+    {
+      "id": "RES-05",
+      "category": "Relief kits",
+      "total": 2400,
+      "available": 1350,
+      "deployed": 1050,
+      "unit": "kits"
+    },
+    {
+      "id": "RES-06",
+      "category": "Water tankers",
+      "total": 6,
+      "available": 3,
+      "deployed": 3,
+      "unit": "tankers"
+    }
+  ],
+  "assignments": [
+    {
+      "team": "Alpha Rescue 1",
+      "asset": "2 rescue boats",
+      "zone": "Z-03",
+      "route": "Route B",
+      "etaMin": 18,
+      "status": "en route",
+      "personnel": 8
+    },
+    {
+      "team": "Bravo Medical 2",
+      "asset": "1 medical team + ambulance",
+      "zone": "Z-03",
+      "route": "Route B",
+      "etaMin": 22,
+      "status": "en route",
+      "personnel": 6
+    },
+    {
+      "team": "Charlie Rescue 3",
+      "asset": "1 rescue boat",
+      "zone": "Z-01",
+      "route": "Route A",
+      "etaMin": 12,
+      "status": "on scene",
+      "personnel": 4
+    },
+    {
+      "team": "Delta Relief 1",
+      "asset": "300 relief kits",
+      "zone": "Z-02",
+      "route": "Route C",
+      "etaMin": 26,
+      "status": "staged",
+      "personnel": 5
+    },
+    {
+      "team": "Echo Medical 1",
+      "asset": "1 mobile medical unit",
+      "zone": "Z-04",
+      "route": "Route D",
+      "etaMin": 9,
+      "status": "on scene",
+      "personnel": 4
+    }
+  ],
+  "agents": [
+    {
+      "id": "image",
+      "name": "Image Interpretation Agent",
+      "short": "Vision",
+      "color": "#22d3ee",
+      "runtimeMs": 840,
+      "input": "UAV RGB frames, RISAT-2B SAR mosaic, camera pose telemetry",
+      "output": "48 object tracks — 18 people, 13 vehicles, 17 buildings",
+      "reasoning": [
+        "Ingested 1,284 UAV frames and aligned SAR pass at 06:18 IST.",
+        "Applied YOLOv8-OBB detector with TensorRT INT8 at 42 FPS on Jetson Orin.",
+        "Fused temporal tracks; rejected 6 low-confidence false positives below 0.55.",
+        "Exported 48 georeferenced detections with class and confidence."
+      ]
+    },
+    {
+      "id": "damage",
+      "name": "Damage Analysis Agent",
+      "short": "Damage",
+      "color": "#fb923c",
+      "runtimeMs": 1120,
+      "input": "Pre/post satellite chips, UAV building masks, flood extent",
+      "output": "24 buildings assessed — 4 minor, 7 major, 6 destroyed, 7 none",
+      "reasoning": [
+        "Compared 0.5 m post-event imagery with 2025 baseline tiles.",
+        "Segmented roof collapse and waterline signatures per structure.",
+        "Classified damage severity using a ResNet-50 change classifier.",
+        "Flagged 6 destroyed structures for structural safety inspection."
+      ]
+    },
+    {
+      "id": "spatial",
+      "name": "Spatial Reasoning Agent",
+      "short": "GIS",
+      "color": "#a78bfa",
+      "runtimeMs": 760,
+      "input": "Georeferenced detections, road graph, DEM, flood polygons",
+      "output": "5 priority zones, 3 blocked road segments, 5 viable routes",
+      "reasoning": [
+        "Overlaid detections on the OSM road graph and 30 m DEM.",
+        "Computed flood reach using SAR water masks and terrain slope.",
+        "Identified 3 road segments as impassable above 0.8 m depth.",
+        "Generated 5 access-aware response routes avoiding closures."
+      ]
+    },
+    {
+      "id": "prioritisation",
+      "name": "Prioritisation Agent",
+      "short": "Rank",
+      "color": "#fbbf24",
+      "runtimeMs": 620,
+      "input": "People count, building damage, flood depth, access, time since SOS",
+      "output": "Weighted risk ranking — Zone 3 (94), Zone 1 (86), Zone 2 (78)",
+      "reasoning": [
+        "Applied weighted multi-criteria score: human life 45%, damage 25%, access 20%, exposure 10%.",
+        "Zone 3 scored 94 due to 14 people and 80% building inundation.",
+        "Zone 1 scored 86 due to industrial exposure and isolated access.",
+        "Produced explainable rank with factor contributions for each zone."
+      ]
+    },
+    {
+      "id": "response",
+      "name": "Response Planning Agent",
+      "short": "Plan",
+      "color": "#4ade80",
+      "runtimeMs": 940,
+      "input": "Priority ranking, resources, route graph, hospital and shelter capacity",
+      "output": "5-zone allocation — 3 boats, 2 medical teams, 5 routes, ETA 9–26 min",
+      "reasoning": [
+        "Solved a constrained vehicle-routing problem for 5 zones.",
+        "Assigned 2 boats and 1 medical team to Zone 3 via Route B.",
+        "Balanced shelter occupancy: IIT Madras has 320 beds free.",
+        "Validated ETAs against current road passability and water depth."
+      ]
+    },
+    {
+      "id": "report",
+      "name": "Report Agent",
+      "short": "Report",
+      "color": "#60a5fa",
+      "runtimeMs": 510,
+      "input": "All agent outputs, confidence scores, action log",
+      "output": "Situation report SITREP-07 with maps, detections and action plan",
+      "reasoning": [
+        "Compiled a one-page SITREP for the District Collector.",
+        "Attached GeoJSON, CSV evidence packs and route maps.",
+        "Highlighted 3 access constraints and 1 hospital capacity risk.",
+        "Published bilingual alert (English / Tamil) to the response channel."
+      ]
+    }
+  ],
+  "georef": {
+    "targetM": 10,
+    "meanErrorM": 6.6,
+    "medianErrorM": 6.5,
+    "p95ErrorM": 9.1,
+    "pass": true,
+    "method": "GNSS position + camera intrinsics + IMU orientation + ray–ground-plane intersection",
+    "records": [
+      {
+        "id": "G-01",
+        "time": "00:00:02.4",
+        "errorM": 4.2,
+        "source": "UAV-07",
+        "groundControl": "GCP-03"
+      },
+      {
+        "id": "G-02",
+        "time": "00:00:03.1",
+        "errorM": 5.8,
+        "source": "UAV-07",
+        "groundControl": "GCP-03"
+      },
+      {
+        "id": "G-03",
+        "time": "00:00:03.9",
+        "errorM": 7.1,
+        "source": "UAV-07",
+        "groundControl": "GCP-04"
+      },
+      {
+        "id": "G-04",
+        "time": "00:00:04.7",
+        "errorM": 6.4,
+        "source": "UAV-07",
+        "groundControl": "GCP-04"
+      },
+      {
+        "id": "G-05",
+        "time": "00:00:05.5",
+        "errorM": 8.9,
+        "source": "UAV-07",
+        "groundControl": "GCP-05"
+      },
+      {
+        "id": "G-06",
+        "time": "00:00:06.3",
+        "errorM": 3.7,
+        "source": "UAV-07",
+        "groundControl": "GCP-05"
+      },
+      {
+        "id": "G-07",
+        "time": "00:00:07.1",
+        "errorM": 5.2,
+        "source": "UAV-07",
+        "groundControl": "GCP-06"
+      },
+      {
+        "id": "G-08",
+        "time": "00:00:07.9",
+        "errorM": 9.4,
+        "source": "UAV-07",
+        "groundControl": "GCP-06"
+      },
+      {
+        "id": "G-09",
+        "time": "00:00:08.7",
+        "errorM": 6.8,
+        "source": "UAV-07",
+        "groundControl": "GCP-07"
+      },
+      {
+        "id": "G-10",
+        "time": "00:00:09.5",
+        "errorM": 7.6,
+        "source": "UAV-07",
+        "groundControl": "GCP-07"
+      },
+      {
+        "id": "G-11",
+        "time": "00:00:10.3",
+        "errorM": 4.9,
+        "source": "UAV-07",
+        "groundControl": "GCP-08"
+      },
+      {
+        "id": "G-12",
+        "time": "00:00:11.1",
+        "errorM": 5.5,
+        "source": "UAV-07",
+        "groundControl": "GCP-08"
+      },
+      {
+        "id": "G-13",
+        "time": "00:00:11.9",
+        "errorM": 6.1,
+        "source": "UAV-07",
+        "groundControl": "GCP-09"
+      },
+      {
+        "id": "G-14",
+        "time": "00:00:12.7",
+        "errorM": 8.2,
+        "source": "UAV-07",
+        "groundControl": "GCP-09"
+      },
+      {
+        "id": "G-15",
+        "time": "00:00:13.5",
+        "errorM": 7.8,
+        "source": "UAV-07",
+        "groundControl": "GCP-10"
+      },
+      {
+        "id": "G-16",
+        "time": "00:00:14.3",
+        "errorM": 5,
+        "source": "UAV-07",
+        "groundControl": "GCP-10"
+      },
+      {
+        "id": "G-17",
+        "time": "00:00:15.1",
+        "errorM": 6.6,
+        "source": "UAV-07",
+        "groundControl": "GCP-11"
+      },
+      {
+        "id": "G-18",
+        "time": "00:00:15.9",
+        "errorM": 9.1,
+        "source": "UAV-07",
+        "groundControl": "GCP-11"
+      },
+      {
+        "id": "G-19",
+        "time": "00:00:16.7",
+        "errorM": 4.4,
+        "source": "UAV-07",
+        "groundControl": "GCP-12"
+      },
+      {
+        "id": "G-20",
+        "time": "00:00:17.5",
+        "errorM": 5.9,
+        "source": "UAV-07",
+        "groundControl": "GCP-12"
+      },
+      {
+        "id": "G-21",
+        "time": "00:00:18.3",
+        "errorM": 7.3,
+        "source": "UAV-07",
+        "groundControl": "GCP-13"
+      },
+      {
+        "id": "G-22",
+        "time": "00:00:19.1",
+        "errorM": 6.9,
+        "source": "UAV-07",
+        "groundControl": "GCP-13"
+      },
+      {
+        "id": "G-23",
+        "time": "00:00:19.9",
+        "errorM": 8.6,
+        "source": "UAV-07",
+        "groundControl": "GCP-14"
+      },
+      {
+        "id": "G-24",
+        "time": "00:00:20.7",
+        "errorM": 5.3,
+        "source": "UAV-07",
+        "groundControl": "GCP-14"
+      },
+      {
+        "id": "G-25",
+        "time": "00:00:21.5",
+        "errorM": 6,
+        "source": "UAV-07",
+        "groundControl": "GCP-15"
+      },
+      {
+        "id": "G-26",
+        "time": "00:00:22.3",
+        "errorM": 7.5,
+        "source": "UAV-07",
+        "groundControl": "GCP-15"
+      },
+      {
+        "id": "G-27",
+        "time": "00:00:23.1",
+        "errorM": 4.8,
+        "source": "UAV-07",
+        "groundControl": "GCP-16"
+      },
+      {
+        "id": "G-28",
+        "time": "00:00:23.9",
+        "errorM": 9,
+        "source": "UAV-07",
+        "groundControl": "GCP-16"
+      },
+      {
+        "id": "G-29",
+        "time": "00:00:24.7",
+        "errorM": 6.2,
+        "source": "UAV-07",
+        "groundControl": "GCP-17"
+      },
+      {
+        "id": "G-30",
+        "time": "00:00:25.5",
+        "errorM": 5.6,
+        "source": "UAV-07",
+        "groundControl": "GCP-17"
+      },
+      {
+        "id": "G-31",
+        "time": "00:00:26.3",
+        "errorM": 7,
+        "source": "UAV-07",
+        "groundControl": "GCP-18"
+      },
+      {
+        "id": "G-32",
+        "time": "00:00:27.1",
+        "errorM": 8.4,
+        "source": "UAV-07",
+        "groundControl": "GCP-18"
+      }
+    ]
+  },
+  "floodTimeline": [
+    {
+      "time": "06:00",
+      "extent": 6.2,
+      "people": 2
+    },
+    {
+      "time": "09:00",
+      "extent": 9.4,
+      "people": 5
+    },
+    {
+      "time": "12:00",
+      "extent": 12.1,
+      "people": 9
+    },
+    {
+      "time": "15:00",
+      "extent": 15.3,
+      "people": 13
+    },
+    {
+      "time": "18:00",
+      "extent": 16.8,
+      "people": 16
+    },
+    {
+      "time": "21:00",
+      "extent": 18.4,
+      "people": 18
+    }
+  ],
+  "damageStats": {
+    "buildingClasses": [
+      {
+        "name": "None",
+        "value": 7,
+        "color": "#4ade80"
+      },
+      {
+        "name": "Minor",
+        "value": 4,
+        "color": "#fbbf24"
+      },
+      {
+        "name": "Major",
+        "value": 7,
+        "color": "#fb923c"
+      },
+      {
+        "name": "Destroyed",
+        "value": 6,
+        "color": "#f87171"
+      }
+    ],
+    "roadStatus": [
+      {
+        "name": "Passable",
+        "value": 3,
+        "color": "#4ade80"
+      },
+      {
+        "name": "Restricted",
+        "value": 0,
+        "color": "#fbbf24"
+      },
+      {
+        "name": "Blocked",
+        "value": 3,
+        "color": "#f87171"
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "Power grid",
+        "value": 62,
+        "affected": true
+      },
+      {
+        "name": "Water supply",
+        "value": 78,
+        "affected": true
+      },
+      {
+        "name": "Telecom",
+        "value": 41,
+        "affected": true
+      },
+      {
+        "name": "Sewerage",
+        "value": 86,
+        "affected": true
+      },
+      {
+        "name": "Bridge access",
+        "value": 70,
+        "affected": true
+      }
+    ],
+    "beforeAfter": [
+      {
+        "metric": "Clear land",
+        "before": 84,
+        "after": 31
+      },
+      {
+        "metric": "Built-up area",
+        "before": 46,
+        "after": 42
+      },
+      {
+        "metric": "Water extent",
+        "before": 8,
+        "after": 57
+      },
+      {
+        "metric": "Vegetation",
+        "before": 39,
+        "after": 21
+      },
+      {
+        "metric": "Road visibility",
+        "before": 72,
+        "after": 28
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "id": "A-01",
+      "severity": "critical",
+      "title": "Zone 3 rescue window narrowing",
+      "detail": "Water depth +0.3 m in last 40 min. 14 people detected.",
+      "time": "2 min ago"
+    },
+    {
+      "id": "A-02",
+      "severity": "warning",
+      "title": "Adyar Bridge closed",
+      "detail": "Route E reroute required. Bridge closure confirmed by GCC.",
+      "time": "9 min ago"
+    },
+    {
+      "id": "A-03",
+      "severity": "info",
+      "title": "Shelter capacity available",
+      "detail": "IIT Madras shelter has 320 beds free.",
+      "time": "14 min ago"
+    },
+    {
+      "id": "A-04",
+      "severity": "warning",
+      "title": "Pallikaranai culvert breach",
+      "detail": "Marsh Road impassable. Route C under review.",
+      "time": "21 min ago"
+    }
+  ]
+}
